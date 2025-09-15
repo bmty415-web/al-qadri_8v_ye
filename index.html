@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الشخصي</title>
+  <!-- أيقونات -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- خط Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/cod.css">
+</head>
+<body>
+
+  <!-- زر القائمة -->
+  <button class="menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div>
+      <div class="profile">
+        <img src="rasmi.jpg" alt="img">
+        <h2>Abdulrahman</h2>
+        <h3>AL_qadri</h3>
+        <p><span>Programmer /</span> Designer </p>
+      </div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+      </nav>
+    </div>
+
+    <div class="icons">
+      <a href="https://www.facebook.com/alqadry.bd.alrhmn" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/8v_ye" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/967772138578" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <div class="footre">
+      <span>Copyriaght</span> ©2025 All rights reserved <span>|</span>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="content">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="intro">
+        <h1>I am <span>Engineer</span></h1>
+        <p>Software Engineer and Web Designer</p>
+        <a href="#work" class="btn">See My Work</a>
+      </div>
+      <span class="hero-img">
+        <img src="1757796378122.jpg" alt="img">
+      </span>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>أنا عبد الرحمن القادري، مطور برمجيات ومصمم مواقع. أمتلك خبرة في بناء مواقع احترافية متجاوبة تعمل على جميع الأجهزة، مع اهتمام كبير بالتفاصيل والتجربة البصرية.</p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <h2>My Services</h2>
+      <div class="services">
+        <div class="service-card">
+          <i class="fas fa-code"></i>
+          <h3>Web Development</h3>
+          <p>تطوير مواقع ويب متكاملة باستخدام أحدث التقنيات.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-paint-brush"></i>
+          <h3>UI/UX Design</h3>
+          <p>تصميم واجهات عصرية سهلة الاستخدام واحترافية.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>Responsive Design</h3>
+          <p>تصميم متجاوب يعمل بسلاسة على مختلف الأجهزة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work">
+      <h2>My Work</h2>
+      <div class="work-gallery">
+        <img src="img33.jpg" alt="work sample">
+        <img src="img33.jpg" alt="work sample">
+        <img src="img33.jpg" alt="work sample">
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("active");
+      document.getElementById("overlay").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
